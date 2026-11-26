@@ -14,8 +14,11 @@ years:
         status: In progress
         image: pitchlink.jpg
         full: pitchlink-full.jpg
-        link: https://derekchui.com/pitchlink/
-        linktext: PitchLink
+        links:
+          - text: PitchLink
+            url: https://derekchui.com/pitchlink/
+          - text: Presentation
+            url: /design/pitchlink-presentation.pdf
         description: Most clubs below the top professional leagues have match film but no tracking data, and even the insights they can get rarely reach the coach while a decision is still open. This project addresses that as one pipeline, from film to tracking to insight, delivered live. It reconstructs player and ball tracking from match film alone, turns that tracking into insights such as pitch control, and delivers them over a stadium network that prioritizes traffic by its relevance to the match.
 
       - title: Agent-Based Adaptive RSMA for 6G with FPGA-Activated Receiver-Side SIC
